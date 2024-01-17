@@ -1,6 +1,8 @@
 This page lists number of fixes or new features introduced to the JavaScript SDK, which serves as a reference to all other SDKs in other languages.
 
-It helps get a quick glance if all SDKs are aligned or not:
+It helps get a quick glance if all SDKs are aligned or not.
+
+Most recent PRs are listed on top:
 
 | PR                                                      | JavaScript | Swift | Kotlin |
 | ------------------------------------------------------- | ---------- | ----- | ------ |
