@@ -6,6 +6,7 @@ Most recent PRs are listed on top:
 
 | PR                                                      | JavaScript | Swift | Kotlin |
 | ------------------------------------------------------- | ---------- | ----- | ------ |
+| https://github.com/featurevisor/featurevisor/issues/248 | ✅          | ❌     | ❌      |
 | https://github.com/featurevisor/featurevisor/issues/236 | ✅          | ✅     | ❌      |
 | https://github.com/featurevisor/featurevisor/issues/212 | ✅          | ❌     | ❌      |
 | https://github.com/featurevisor/featurevisor/issues/211 | ✅          | ❌     | ❌      |
