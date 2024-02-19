@@ -31,7 +31,7 @@ Most recent PRs are listed on top:
 | https://github.com/featurevisor/featurevisor/issues/51  | ✅          | ❌     | ❌      |
 | https://github.com/featurevisor/featurevisor/issues/52  | ✅          | ❌     | ❌      |
 | https://github.com/featurevisor/featurevisor/issues/48  | ✅          | ❌     | ❌      |
-| https://github.com/featurevisor/featurevisor/issues/47  | ✅          | ❌     | ❌      |
+| https://github.com/featurevisor/featurevisor/issues/47  | ✅          | ❌     | ✅      |
 | https://github.com/featurevisor/featurevisor/issues/30  | ✅          | ❌     | ✅      |
 | https://github.com/featurevisor/featurevisor/issues/28  | ✅          | ❌     | ✅      |
 | https://github.com/featurevisor/featurevisor/issues/23  | ✅          | ❌     | ✅      |
